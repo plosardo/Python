@@ -275,7 +275,6 @@ def main():
             
             print(f"\n{workout_type.capitalize()} Workout Playlist:")
             print(format_playlist(playlist))
-            
             save_option = input("Do you want to save this playlist? (y/n): ").lower()
             if save_option == 'y':
                 filename = input("Enter filename to save (e.g., my_playlist.json): ")
